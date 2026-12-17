@@ -20,3 +20,4 @@ python -m streamlit run app.py
 7. Reports
 
 The app keeps the uploaded original dataset unchanged and performs cleaning on a separate working copy.
+"# smart-data-quality-analyzer" 
